@@ -4,7 +4,7 @@
 </h1>
  
 <h4 align='center'>
-  My Toolkit
+  My Toolkit (before the agentic overlord takeover)
 </h4>  
 <div align="center" valign="top">
   <a href="https://skillicons.dev">
@@ -27,8 +27,6 @@
 - Taking the
   [deep dive on machine learning](https://github.com/dpgraham4401/dpgraham4401/blob/main/src/content/articles/reading-list.md#ai-specific)
 - Creating infrastructure on GCP and Cloudflare that almost scales to zero with Terraform/Opentofu.
-- [Refreshing my C++](https://github.com/dpgraham4401/dpgraham4401/blob/main/src/content/articles/reading-list.md)
-- Seeing if the hype on writing code with agents is all it's cracked up to be.
-- Taking Comp. Sci. classes through University of Maryland online
-- As always, any technical good book
-  [I can get my hands on](https://github.com/dpgraham4401/dpgraham4401/blob/main/src/content/articles/reading-list.md)
+- Getting used to not writing the code by hand anymore.
+- Taking a break from technical books to enjoy some history fiction books
+  [history, fiction, or whatever fits my fancy](https://github.com/dpgraham4401/dpgraham4401/blob/main/src/content/articles/reading-list.md)
